@@ -64,7 +64,7 @@ jobs:
           done
 
       - name: Run MCP conformance (server, active suite)
-        uses: modelcontextprotocol/conformance@v0.1.16
+        uses: modelcontextprotocol/conformance@v0.2.0
         with:
           mode: server
           url: http://127.0.0.1:8010/mcp
